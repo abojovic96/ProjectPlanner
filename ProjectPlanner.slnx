@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/aspire/">
+    <Project Path="src/aspire/ProjectPlanner.Aspire.AppHost/ProjectPlanner.Aspire.AppHost.csproj" Id="0f31a6a4-6d19-4ec6-b5c2-f360e61fd569" />
+  </Folder>
+  <Folder Name="/src/auth/">
+    <Project Path="src/auth/ProjectPlanner.Identity/ProjectPlanner.Identity.csproj" Id="955f7da3-7c10-425c-a96b-cf9861983052" />
+  </Folder>
+  <Folder Name="/src/domain/">
+    <Project Path="src/domain/ProjectPlanner.API/ProjectPlanner.API.csproj" />
+    <Project Path="src/domain/ProjectPlanner.Persistence/ProjectPlanner.Persistence.csproj" />
+    <Project Path="src/domain/ProjectPlanner.Services/ProjectPlanner.Services.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/integration/">
+    <Project Path="tests/integration/ProjectPlanner.Domain.Tests.Integration/ProjectPlanner.Domain.Tests.Integration.csproj" Id="345ee2f8-cbd1-407d-b494-fb6adc45e5d9" />
+    <Project Path="tests/integration/ProjectPlanner.Identity.Tests.Integration/ProjectPlanner.Identity.Tests.Integration.csproj" Id="ee1468c8-6bb3-4ff2-8a29-d35c03150c96" />
+  </Folder>
+  <Folder Name="/tests/unit/">
+    <Project Path="tests/unit/ProjectPlanner.Domain.Tests.Unit/ProjectPlanner.Domain.Tests.Unit.csproj" Id="44124300-408d-472b-b002-5e4c8ffafab1" />
+    <Project Path="tests/unit/ProjectPlanner.Identity.Tests.Unit/ProjectPlanner.Identity.Tests.Unit.csproj" Id="7c4e77bf-d4cc-44ab-adc8-818ad9211b85" />
+  </Folder>
+</Solution>
